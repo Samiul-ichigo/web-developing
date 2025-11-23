@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .one{
+            height: 100vh;
+            width: 100vb;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+           
+        }
+        .two{
+             background-color: fuchsia;
+            border: 1px solid black;
+            height: 400px;
+            width: 400px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 30px;
+
+            transition:all 0.1s linear ; 
+        }
+
+        .two:hover{
+            /* transform: rotate(20deg);
+            transform: scale(0.8); */
+            /* transform: skew(4deg); */
+
+            transform: translate(300px,300px);
+            /* x,y axis */
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+        <div class="two">
+
+            Welcome to the soul society
+        </div>
+    </div>
+</body>
+</html>

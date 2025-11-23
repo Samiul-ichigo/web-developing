@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            height: 200vh;
+            width: 180vb;
+            background-color: indianred;
+            border: 1px black solid;
+            box-sizing: border-box;
+            margin: 6px;
+            padding: 6px;
+
+        }
+        .b{
+            height: 100px;
+            width: 400px;
+            background-color: blue;
+            border: 1px black solid;
+            margin: 2px;
+            padding: 2px;
+            border-radius: 20px;
+            position: relative;
+
+
+            animation: one;
+
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-delay: 2s;
+
+            animation-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+            /* erokom ease,ease-in,ease-out,ease-in-out,linear, */
+             animation-direction:alternate; 
+            /* erokom reverse,alternate reverse */
+
+            animation-fill-mode: both;
+           /* eta dile animation-direction bondho kore debo */
+        }
+
+        @keyframes one {
+            from{
+
+                top:0;
+                left: 0;;
+            }
+            to{
+
+                top: 0;
+                left: 1310px;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="a">
+        <div class="b"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../ten"
+		},
+		{
+			"path": "../../../../Downloads/colorful-letter-gradient-logo-design"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../eight2"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ten"
+	}
+}

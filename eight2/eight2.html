@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .con{
+
+            background-color: bisque;
+            margin: 5px;
+            padding: 5px;
+            border: 5px black solid;
+            height: 800px;
+            
+            display: flex;
+            flex-flow: row;
+            
+
+             flex-wrap: wrap; 
+             justify-content: start;
+             align-items: start;
+             /* align item start na dile by default stretch dekhabe */
+            
+        }
+
+        .class{
+           
+            margin: 2px;
+            padding: 2px;
+
+            border: 2px black solid;
+        }
+
+        #one{
+
+            background-color: red;
+            align-self: end;
+        }
+        #two{
+
+             background-color: royalblue;
+             align-self: center;
+           
+        }
+        #three{
+
+             background-color: tomato;
+             align-self: start;
+        }
+        #four{
+
+            background-color: lawngreen;
+            align-self: stretch;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="class" id="one">one</div>
+        <div class="class" id="two">two</div>
+        <div class="class" id="three">three</div>
+        <div class="class" id="four">four</div>
+    </div>
+</body>
+</html>

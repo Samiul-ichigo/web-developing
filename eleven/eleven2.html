@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            height: 200vh;
+            width: 180vb;
+            background-color: indianred;
+            border: 1px black solid;
+            box-sizing: border-box;
+            margin: 6px;
+            padding: 6px;
+
+        }
+        .b{
+            height: 100px;
+            width: 400px;
+            background-color: blue;
+            border: 1px black solid;
+            margin: 2px;
+            padding: 2px;
+            border-radius: 20px;
+            position: relative;
+
+
+            animation: one 5s infinite 1s linear alternate;
+        }
+
+        @keyframes one {
+            from{
+
+                top:0;
+                left: 0;
+            }
+            to{
+
+                top: 0;
+                left: 1310px;
+            }
+            
+        }
+
+        .c{
+            height: 100px;
+            width: 400px;
+            background-color: blue;
+            border: 1px black solid;
+            margin: 2px;
+            padding: 2px;
+            border-radius: 20px;
+            position: relative;
+
+            animation: two 5s infinite 1s linear alternate;
+        }
+
+        @keyframes two {
+            from{
+
+                top: 700px;
+                left: 1310px;
+            }
+            to{
+
+                top: 700px;
+                left: 0;
+            }
+        }
+        .d{
+             height: 100px;
+            width: 100px;
+            background-color: blue;
+            border: 1px black solid;
+            margin: 2px;
+            padding: 2px;
+            border-radius: 200px;
+            position: relative;
+
+             animation: three 5s infinite 1s linear alternate;
+        }
+
+        @keyframes three {
+            0%{
+
+                top: 700px;
+                left: 1310px;
+            }
+            30%{
+
+                top: 0;
+                left: 650px;
+            }
+            60%{
+
+                top: 700px;
+                left:200px;
+            }
+            100%{
+
+                top: 0;
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="a">
+        <div class="b">
+
+        </div>
+        <div class="c"></div>
+        <div class="d"></div>
+    </div>
+</body>
+</html>

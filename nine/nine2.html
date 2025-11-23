@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .con{
+
+            background-color: bisque;
+            margin: 5px;
+            padding: 5px;
+            border: 5px black solid;
+
+            display: flex;
+            
+        }
+
+        .class{
+            height: 200px;
+            width: 200px;
+            margin: 2px;
+            padding: 2px;
+
+            border: 2px black solid;
+        }
+
+        #one{
+
+            background-color: red;
+        }
+        #two{
+
+             background-color: royalblue
+           
+        }
+        #three{
+
+             background-color: tomato
+        }
+        #four{
+
+            background-color: lawngreen;
+        }
+
+        @media (min-width:640px) {
+            .con{
+                flex-direction: row;
+            }
+        }
+
+         @media (max-width:640px) {
+            .con{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="class" id="one"></div>
+        <div class="class" id="two"></div>
+        <div class="class" id="three"></div>
+        <div class="class" id="four"></div>
+    </div>
+</body>
+</html>

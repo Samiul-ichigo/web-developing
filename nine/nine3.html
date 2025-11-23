@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            display: flex;
+            flex-direction: row;
+        }
+        .b{
+            
+            flex-direction: column;
+        }
+
+        @media (max-width:640px) {
+            .a{
+                flex-direction: column;
+            }
+        }
+
+         @media (min-width:640px) {
+            .a{
+                flex-direction: row;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="a">
+        <div class="b">
+            <div>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eveniet, illo aspernatur cum ipsam ducimus inventore quidem. Ipsam quidem doloribus quaerat aliquam, itaque similique laudantium explicabo minus natus? Aliquid quos nihil eius, minima magni id libero molestiae. Perferendis suscipit ducimus iste eligendi quia ut commodi, molestias illum saepe quam qui? Earum.</div>
+        
+        </div>
+        <div class="c"><img src="nine.jpeg" alt="pic" height="200px" width="200px"></div>
+    </div>
+</body>
+</html>

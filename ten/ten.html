@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --primary-color: royalblue;
+            --custom-width: 10px;
+        }
+        .one{
+            background-color: blanchedalmond;
+            height: 400px;
+            width: 700px;
+
+            border: 1px black solid;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .two{
+            background-color: royalblue;
+            height: 200px;
+            width: 200px;
+
+            border: 1px black solid;
+
+            box-shadow:inset var(--custom-width) var(--custom-width) var(--custom-width) var(--custom-width) black,20px 20px green;
+            /* height,width,blur,spread */
+            /* ekhane variable use kora hoeche  */
+            /* ekivabe text shadow */
+        }
+        .two2{
+            background-color: royalblue;
+            height: 200px;
+            width: 200px;
+
+            border: 1px black solid;
+
+            box-shadow: 10px 10px 10px 10px black,20px 20px green;
+            /* height,width,blur,spread */
+        }
+        .a{
+            margin: 2px;
+            padding: 2px;
+        }
+
+        .b{
+            margin: 2px;
+            padding: 2px;
+        }
+
+        .c{
+            margin: 2px;
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+        <div class="two">
+            <img src="107.jpg" alt="two" height="50px" width="50px" class="a">
+            <h5 class="b">Welcome to the soul society</h5>
+            <p class="c">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore totam cumque </p>
+        </div>
+
+        <div class="two2">
+            <img src="107.jpg" alt="two" height="50px" width="50px" class="a">
+            <h5 class="b">Welcome to the soul society</h5>
+            <p class="c">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore totam cumque </p>
+        </div>
+    </div>
+
+     
+</body>
+</html>
